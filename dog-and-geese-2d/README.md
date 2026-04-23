@@ -9,7 +9,7 @@ Language: GDScript
 
 ## Screenshots
 
-
+<img width="1153" height="736" alt="image" src="https://github.com/user-attachments/assets/811e90a2-7d6d-43bb-82bd-4e3aa86cdcaf" />
 
 
 ## Instructions
