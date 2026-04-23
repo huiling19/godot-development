@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cxoj0csm5rcmn"]
+
+[ext_resource type="Script" uid="uid://dklc1gmvgs41f" path="res://lake.gd" id="1_cwlqb"]
+[ext_resource type="Texture2D" uid="uid://d18gnerrg7xeu" path="res://arts/pond.png" id="2_nwgpg"]
+[ext_resource type="AudioStream" uid="uid://blo5ko88eewb1" path="res://arts/gameover.wav" id="3_5qfex"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5qfex"]
+radius = 86.0
+height = 417.03162
+
+[node name="Lake" type="Area2D" unique_id=1911885672]
+script = ExtResource("1_cwlqb")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2058922686]
+position = Vector2(754.00006, 110)
+scale = Vector2(0.40416667, 0.43529412)
+texture = ExtResource("2_nwgpg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1788750357]
+position = Vector2(754, 158)
+rotation = 1.4835298
+shape = SubResource("CapsuleShape2D_5qfex")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1466669402]
+stream = ExtResource("3_5qfex")
+volume_db = 0.635

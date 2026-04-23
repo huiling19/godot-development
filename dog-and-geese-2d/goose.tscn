@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://byvnh1cfk26py"]
+
+[ext_resource type="Script" uid="uid://c6ndyos7yhkqe" path="res://goose.gd" id="1_j3sk7"]
+[ext_resource type="Texture2D" uid="uid://b23rhxv083d4v" path="res://arts/goose.svg" id="2_0bfld"]
+[ext_resource type="AudioStream" uid="uid://crd117vophd0y" path="res://arts/House In a Forest Loop.ogg" id="3_0bfld"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_uhn6u"]
+radius = 28.0
+height = 56.0
+
+[node name="Goose" type="CharacterBody2D" unique_id=642420516]
+script = ExtResource("1_j3sk7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2001963868]
+position = Vector2(0.99999994, -0.99999994)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_0bfld")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1437123892]
+shape = SubResource("CapsuleShape2D_uhn6u")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1806590498]
+stream = ExtResource("3_0bfld")
+volume_db = 0.7

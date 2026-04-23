@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://de7o7sfx7qrn7"]
+
+[ext_resource type="Texture2D" uid="uid://ckq20x50ojtei" path="res://arts/grass.png" id="1_kl2qe"]
+
+[node name="Grass" type="CanvasLayer" unique_id=1684685669]
+layer = -1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1853665181]
+texture = ExtResource("1_kl2qe")

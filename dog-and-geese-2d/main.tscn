@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bn4mlxkiyfoli"]
+
+[ext_resource type="Script" uid="uid://c1fxnbclx3dj8" path="res://main.gd" id="1_272bh"]
+[ext_resource type="PackedScene" uid="uid://d3u870yerg7e3" path="res://game_manager.tscn" id="1_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ccf3hd8f0hi07" path="res://dog.tscn" id="2_7mycd"]
+[ext_resource type="PackedScene" uid="uid://cxoj0csm5rcmn" path="res://lake.tscn" id="4_5vw27"]
+[ext_resource type="PackedScene" uid="uid://dkxm50bef5gwy" path="res://ui.tscn" id="5_kek77"]
+[ext_resource type="PackedScene" uid="uid://de7o7sfx7qrn7" path="res://grass.tscn" id="6_7mycd"]
+
+[node name="Main" type="Node2D" unique_id=787767148]
+script = ExtResource("1_272bh")
+
+[node name="GameManager" parent="." unique_id=268757142 instance=ExtResource("1_lquwl")]
+
+[node name="Dog" parent="." unique_id=2046652694 instance=ExtResource("2_7mycd")]
+z_index = 1
+
+[node name="Lake" parent="." unique_id=1911885672 instance=ExtResource("4_5vw27")]
+position = Vector2(-3, 2)
+
+[node name="Grass" parent="." unique_id=1684685669 instance=ExtResource("6_7mycd")]
+
+[node name="UI" parent="." unique_id=1727640306 instance=ExtResource("5_kek77")]
